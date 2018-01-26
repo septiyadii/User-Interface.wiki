@@ -9,4 +9,21 @@ Dalam Hal ini Saya akan menambahkan Materi dasar Pembuatan aplikasi dengan tekni
 
 ![](https://github.com/septiyadii/User-Interface/blob/master/img/sample-prototype.png)
 
-Dan kedepan teman-teman akan mulai membuat aplikasi simple, seperti kartu ucapan dan lain sebagainya, begitu juga dengan aplikasi expert yang akan dibuat. 
+Dan kedepan teman-teman akan mulai membuat aplikasi simple, seperti kartu ucapan dan lain sebagainya, begitu juga dengan aplikasi expert yang akan dibuat. Berikut adalah `tool-tools` untuk mengembangkan aplikasi dengan teknik `wireframing` yaitu sebagai berikut:
+- Flulid UI
+- Draw.io
+- Just In Mind
+
+![](https://cdn.pixabay.com/photo/2016/09/08/17/46/user-interface-1655006_960_720.png)
+
+Dalam hal ini kita mengatasi hambatan ini dengan serius dan menemukan cara untuk membantu mengatasinya. Tujuan kita adalah membuat kurva belajar senyaman mungkin untuk Anda sebagai siswa, jadi kepercayaan diri teman-teman tumbuh dengan setiap konsep baru yang dikuasai.
+
+### Dengan Visual
+Semua pelajar dengan teknik `visual` di luar sana, kita menggunakan banyak `gambar, analogi, dan alat peraga` untuk menjelaskan konsep teknis yang mungkin bisa membingungkan.
+
+![](https://lh3.googleusercontent.com/Glj2IRowfFR_VHOZRPTUux8eHGAm3z2qAl2FKIQvBqcCPclpDnD3cvPRFFBulnFyuIDtjexlHg_MDf-ur9s=s0#w=1342&h=768)
+
+### Kumpulan Kosa Kata
+Kita juga tidak ingin teman-teman diliputi oleh semua istilah yang muncul, atau merasa perlu menghafalnya. Solusinya, kita telah membuat daftar istilah `kosakata` untuk membantu Anda. Jika Anda lupa kata-kata apa, berarti Anda dapat memeriksa `glosarium` untuk `gambar, deskripsi, dan contoh kode` yang indah.
+
+![](https://lh3.googleusercontent.com/rjRD6UKHuANYWFwvZ_0y3znalwR2qGQ0xFHGg7OkFEetRITVk3AALaXcAabJ4DEsE7s2YlkVRpQ5rgfZ1E8=s0#w=1194&h=649)
