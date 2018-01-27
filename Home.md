@@ -18,12 +18,12 @@ Dan kedepan teman-teman akan mulai membuat aplikasi simple, seperti kartu ucapan
 
 Dalam hal ini kita mengatasi hambatan ini dengan serius dan menemukan cara untuk membantu mengatasinya. Tujuan kita adalah membuat kurva belajar senyaman mungkin untuk Anda sebagai siswa, jadi kepercayaan diri teman-teman tumbuh dengan setiap konsep baru yang dikuasai.
 
-### Dengan Visual
+### A. Dengan Visual
 Semua pelajar dengan teknik `visual` di luar sana, kita menggunakan banyak `gambar, analogi, dan alat peraga` untuk menjelaskan konsep teknis yang mungkin bisa membingungkan.
 
 ![](https://lh3.googleusercontent.com/Glj2IRowfFR_VHOZRPTUux8eHGAm3z2qAl2FKIQvBqcCPclpDnD3cvPRFFBulnFyuIDtjexlHg_MDf-ur9s=s0#w=1342&h=768)
 
-### Kumpulan Kosa Kata
+### B. Kumpulan Kosa Kata
 Kita juga tidak ingin teman-teman diliputi oleh semua istilah yang muncul, atau merasa perlu menghafalnya. Solusinya, kita telah membuat daftar istilah `kosakata` untuk membantu Anda. Jika Anda lupa kata-kata apa, berarti Anda dapat memeriksa `glosarium` untuk `gambar, deskripsi, dan contoh kode` yang indah.
 
 ![](https://lh3.googleusercontent.com/rjRD6UKHuANYWFwvZ_0y3znalwR2qGQ0xFHGg7OkFEetRITVk3AALaXcAabJ4DEsE7s2YlkVRpQ5rgfZ1E8=s0#w=1194&h=649)
