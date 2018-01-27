@@ -16,7 +16,7 @@ Tunggu beberapa saat kemudian akan muncul tampilan seperti berikut untuk loading
 
 ![](https://github.com/septiyadii/User-Interface/blob/master/img/start.png)
 
-`Android Studio` yang kita Gunakan diatas adalah Versi `3.0.1` yang release pada `Oktober 2017` lalu
+`Android Studio` yang kita Gunakan diatas adalah Versi `3.0.1` yang release pada `Agustus 2017` lalu
 
 ![](https://github.com/septiyadii/User-Interface/blob/master/img/overview.png)
 
@@ -29,6 +29,8 @@ Pada bagian ini pilih `Start a New Android Studio Project` kemudian kita akan di
 
 ![](https://github.com/septiyadii/User-Interface/blob/master/img/create-project/pic1.png)
 
-Berikut sedikit penjelasannya ada pada gambar berikut:
+Berikut sedikit pen`jelas`annya ada pada gambar berikut:
 
 ![](https://github.com/septiyadii/User-Interface/blob/master/img/create-project/pic2.png)
+
+Jika sudah klik `Next`
